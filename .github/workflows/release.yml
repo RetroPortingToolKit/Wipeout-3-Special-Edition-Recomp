@@ -54,7 +54,6 @@ jobs:
         {0}"},{"os":"macos-15","artifact":"macos-arm64","shell":"bash","deployment_target":"11.0"},{"os":"macos-15-intel","artifact":"macos-x64","shell":"bash","deployment_target":"11.0"}]'
       package-kind: setup
       package-script: scripts/package_setup_release.sh
-      extra-package-script: scripts/package_lean_release.sh
       extra-cmake-args: ''
       require-retail-backend: false
       lint-boot-exe: false
